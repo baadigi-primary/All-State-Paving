@@ -121,8 +121,8 @@ export default function Header() {
                     </svg>
                   )}
                 </Link>
-                {"children" in link && openDropdown === link.label && (
-                  <div className="absolute top-full left-0 bg-white shadow-lg rounded-md py-2 min-w-[220px] z-50 border border-gray-100">
+                {"children" in link && (
+                  <div hidden={openDropdown !== link.label} className="absolute top-full left-0 bg-white shadow-lg rounded-md py-2 min-w-[220px] z-50 border border-gray-100">
                     {link.children.map((child) => (
                       <Link
                         key={child.href}

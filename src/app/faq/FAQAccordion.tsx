@@ -30,12 +30,12 @@ export default function FAQAccordion({ faqs }: { faqs: FAQ[] }) {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
             </svg>
           </button>
-          {open === i && (
-            <div
-              className="px-6 pb-4 text-gray-600 text-sm leading-relaxed bg-gray-50"
-              dangerouslySetInnerHTML={{ __html: faq.a }}
-            />
-          )}
+          {/* ponytail: every answer stays in the HTML (closed = `hidden`) so crawlers read it. */}
+          <div
+            hidden={open !== i}
+            className="px-6 pb-4 text-gray-600 text-sm leading-relaxed bg-gray-50"
+            dangerouslySetInnerHTML={{ __html: faq.a }}
+          />
         </div>
       ))}
     </div>
