@@ -4,9 +4,9 @@ import { AREAS } from "@/lib/areas-data";
 import { COMPARE_PAGES } from "@/lib/compare-content";
 import { getPublishedPosts } from "@/lib/supabase";
 
-// Without this the sitemap is built once and frozen, so posts that publish on a
-// schedule after the last deploy never reach it. Matches the blog pages' 300s.
-export const revalidate = 300;
+// Rendered per request: revalidate = 300 still froze at the last deploy, so posts
+// published from the dashboard after it never made it in.
+export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteLastModified = new Date("2026-06-15");
