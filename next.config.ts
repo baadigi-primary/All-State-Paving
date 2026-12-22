@@ -15,6 +15,9 @@ const BLOG_REDIRECTS: [string, string][] = [
 ];
 
 const nextConfig: NextConfig = {
+  // Googlebot/GPTBot aren't in Next's default HTML-limited bot list, so on dynamic
+  // pages <title>/canonical can stream into <body>. Block metadata for every UA.
+  htmlLimitedBots: /.*/,
   async redirects() {
     return BLOG_REDIRECTS.map(([from, to]) => ({
       source: `/blog/${from}`,
