@@ -8,6 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import { COMPANY, SITE_URL } from "@/lib/constants";
 
 import WebMcp from "@/components/WebMcp";
+import { PrivacyGate } from "@/components/PrivacyChoices";
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
@@ -170,18 +171,6 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} antialiased`}>
       <body className="min-h-screen flex flex-col">
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-206Y1QGMS5"
-          strategy="afterInteractive"
-        />
-        <Script id="gtag-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-206Y1QGMS5');
-          `}
-        </Script>
         <JsonLd data={organizationSchema} />
         <JsonLd data={localBusinessSchema} />
         <JsonLd data={websiteSchema} />
@@ -189,6 +178,20 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <WebMcp />
+        <PrivacyGate policyHref="/privacy-policy">
+          <Script
+            src="https://www.googletagmanager.com/gtag/js?id=G-206Y1QGMS5"
+            strategy="afterInteractive"
+          />
+          <Script id="gtag-init" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-206Y1QGMS5');
+            `}
+          </Script>
+        </PrivacyGate>
       </body>
     </html>
   );

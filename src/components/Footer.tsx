@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { COMPANY, SERVICES } from "@/lib/constants";
+import { PrivacyChoicesLink } from "@/components/PrivacyChoices";
 
 export default function Footer() {
   return (
@@ -134,6 +135,10 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
           <p>&copy; {new Date().getFullYear()} All State Paving. All rights reserved.</p>
+          <div className="flex items-center gap-4">
+            <Link href="/privacy-policy" className="hover:text-gold transition-colors">Privacy Policy</Link>
+            <PrivacyChoicesLink className="hover:text-gold transition-colors" />
+          </div>
           <p>
             Marketing by{" "}
             <a href="https://www.baadigi.com/services/seo/paving" className="text-gold underline" target="_blank" rel="noopener noreferrer">
