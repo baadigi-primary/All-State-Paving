@@ -64,3 +64,9 @@ html {
 .ghost-text-light {
   color: rgba(255, 255, 255, 0.06);
 }
+
+/* Slide-in animations start off to the side; without this phones get a page wider than the screen. */
+html,
+body {
+  overflow-x: clip;
+}
