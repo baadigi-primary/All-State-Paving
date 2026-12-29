@@ -171,11 +171,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} antialiased`}>
       <body className="min-h-screen flex flex-col">
+        <a href="#main" className="skip-link">Skip to main content</a>
         <JsonLd data={organizationSchema} />
         <JsonLd data={localBusinessSchema} />
         <JsonLd data={websiteSchema} />
         <Header />
-        <main className="flex-1">{children}</main>
+        <main id="main" tabIndex={-1} className="flex-1">{children}</main>
         <Footer />
         <WebMcp />
         <PrivacyGate policyHref="/privacy-policy">

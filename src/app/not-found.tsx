@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <section className="py-24">
       <div className="max-w-3xl mx-auto px-4 text-center">
-        <p className="text-gold uppercase tracking-[0.3em] text-sm font-semibold mb-4">
+        <p className="text-gold-text uppercase tracking-[0.3em] text-sm font-semibold mb-4">
           404 — Page Not Found
         </p>
         <h1 className="text-4xl md:text-5xl font-black text-navy mb-6">
@@ -54,7 +54,7 @@ export default function NotFound() {
           </ul>
           <Link
             href="/areas-served"
-            className="text-gold font-semibold text-sm mt-4 inline-block hover:underline"
+            className="text-gold-text font-semibold text-sm mt-4 inline-block hover:underline"
           >
             View Areas We Serve →
           </Link>

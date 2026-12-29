@@ -39,7 +39,7 @@ export default function CompareIndexPage() {
                   {p.title}
                 </h2>
                 <p className="text-gray-600 text-sm leading-relaxed">{p.metaDescription}</p>
-                <span className="text-gold font-semibold text-sm mt-4 inline-block">
+                <span className="text-gold-text font-semibold text-sm mt-4 inline-block">
                   Read the comparison →
                 </span>
               </Link>

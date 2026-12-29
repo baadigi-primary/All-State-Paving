@@ -111,7 +111,7 @@ export default async function BlogPage() {
                   )}
                   <div className="p-6">
                     {post.published_at && (
-                      <time className="text-gray-400 text-xs">
+                      <time className="text-gray-500 text-xs">
                         {formatDate(post.published_at)}
                       </time>
                     )}
@@ -123,7 +123,7 @@ export default async function BlogPage() {
                         {post.excerpt}
                       </p>
                     )}
-                    <span className="text-gold font-semibold text-sm flex items-center gap-1">
+                    <span className="text-gold-text font-semibold text-sm flex items-center gap-1">
                       Read More
                       <svg
                         className="w-4 h-4 group-hover:translate-x-1 transition-transform"

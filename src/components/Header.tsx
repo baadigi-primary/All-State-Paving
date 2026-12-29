@@ -109,6 +109,8 @@ export default function Header() {
                 className="relative group"
                 onMouseEnter={() => "children" in link ? setOpenDropdown(link.label) : undefined}
                 onMouseLeave={() => setOpenDropdown(null)}
+                onFocus={() => "children" in link ? setOpenDropdown(link.label) : undefined}
+                onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpenDropdown(null); }}
               >
                 <Link
                   href={link.href}

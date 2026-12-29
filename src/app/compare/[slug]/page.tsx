@@ -95,7 +95,7 @@ export default async function ComparePage({
               <h2 className="text-3xl font-black text-navy mb-2">
                 {page.optionA} vs {page.optionB}: Which Is Right for You?
               </h2>
-              <p className="text-sm text-gray-400 mb-6">
+              <p className="text-sm text-gray-500 mb-6">
                 Last updated: {page.lastUpdated}
               </p>
 
@@ -116,7 +116,7 @@ export default async function ComparePage({
                 </svg>
                 {page.trustLine}
               </div>
-              <p className="text-xs text-gray-400 mb-8 italic">{page.experienceLine}</p>
+              <p className="text-xs text-gray-500 mb-8 italic">{page.experienceLine}</p>
 
               {/* Comparison table — near the top, highly citable for AI Overviews / GEO */}
               <div className="overflow-x-auto rounded-lg border border-gray-200 mb-12">

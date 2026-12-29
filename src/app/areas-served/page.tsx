@@ -74,7 +74,7 @@ export default function AreasServedPage() {
                   <h3 className="text-xl font-bold text-navy group-hover:text-gold transition-colors">{area.name}, {area.state ?? "OH"}</h3>
                 </div>
                 <p className="text-gray-600 text-sm leading-relaxed mb-3">{area.intro.split("\n\n")[0].slice(0, 150)}...</p>
-                <span className="text-gold font-semibold text-sm">Learn More →</span>
+                <span className="text-gold-text font-semibold text-sm">Learn More →</span>
               </Link>
             ))}
           </div>

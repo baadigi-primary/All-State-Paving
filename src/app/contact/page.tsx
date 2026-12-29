@@ -96,18 +96,18 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-bold text-navy">Phone</h3>
                     <p className="text-gray-600 text-sm">
-                      <a href={`tel:${COMPANY.phoneTel}`} className="hover:text-gold transition-colors">
+                      <a href={`tel:${COMPANY.phoneTel}`} className="inline-block py-0.5 hover:text-gold transition-colors">
                         {COMPANY.phone}
                       </a>
                     </p>
                     <p className="text-gray-600 text-sm">
-                      <a href={`tel:${COMPANY.phoneAltTel}`} className="hover:text-gold transition-colors">
+                      <a href={`tel:${COMPANY.phoneAltTel}`} className="inline-block py-0.5 hover:text-gold transition-colors">
                         {COMPANY.phoneAlt}
                       </a>{" "}
                       (Gainesville, FL)
                     </p>
                     <p className="text-gray-600 text-sm">
-                      <a href={`tel:${COMPANY.ohio.phoneTel}`} className="hover:text-gold transition-colors">
+                      <a href={`tel:${COMPANY.ohio.phoneTel}`} className="inline-block py-0.5 hover:text-gold transition-colors">
                         {COMPANY.ohio.phone}
                       </a>{" "}
                       (Delaware, OH)

@@ -42,7 +42,7 @@ export async function generateMetadata({
   };
 }
 
-const LINK_CLASS = "text-gold hover:text-gold/80 underline";
+const LINK_CLASS = "text-gold-text hover:text-navy underline";
 
 function inlineMd(s: string): string {
   return s
@@ -255,11 +255,11 @@ export default async function BlogPostPage({
                   </span>
                 )}
                 {post.published_at && (
-                  <time className="text-gray-400">
+                  <time className="text-gray-500">
                     {formatDate(post.published_at)}
                   </time>
                 )}
-                <span className="text-gray-400">|</span>
+                <span className="text-gray-500">|</span>
                 <Link
                   href="/about"
                   className="text-gray-500 hover:text-navy transition-colors"
@@ -316,13 +316,13 @@ export default async function BlogPostPage({
                         href={`/blog/${p.slug}`}
                         className={`block text-sm transition-colors ${
                           p.slug === slug
-                            ? "text-gold font-semibold"
+                            ? "text-gold-text font-semibold"
                             : "text-gray-600 hover:text-navy"
                         }`}
                       >
                         <span className="font-medium">{p.title}</span>
                         {p.published_at && (
-                          <span className="block text-xs text-gray-400 mt-0.5">
+                          <span className="block text-xs text-gray-500 mt-0.5">
                             {formatDate(p.published_at)}
                           </span>
                         )}
@@ -411,7 +411,7 @@ export default async function BlogPostPage({
                     )}
                     <div className="p-5">
                       {p.published_at && (
-                        <time className="text-gray-400 text-xs">
+                        <time className="text-gray-500 text-xs">
                           {formatDate(p.published_at)}
                         </time>
                       )}

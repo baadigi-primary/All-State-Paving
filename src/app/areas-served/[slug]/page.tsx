@@ -114,7 +114,7 @@ export default async function AreaPage({
               <h2 className="text-3xl font-black text-navy mb-2">
                 {area.headline}
               </h2>
-              <p className="text-sm text-gray-400 mb-6">
+              <p className="text-sm text-gray-500 mb-6">
                 Last updated: {area.updated ?? "June 2026"}
               </p>
 
@@ -258,7 +258,7 @@ export default async function AreaPage({
                   </ul>
                   <Link
                     href="/areas-served"
-                    className="text-gold font-semibold text-sm mt-4 inline-block hover:underline"
+                    className="text-gold-text font-semibold text-sm mt-4 inline-block hover:underline"
                   >
                     View All Areas →
                   </Link>
